@@ -1,0 +1,21 @@
+{
+	"Name": "Task Counter for Asana",
+	"Description": "Live Asana task counts on your Stream Deck: tasks due today (with overdue warning) and the number of open tasks in any project column. Not affiliated with or endorsed by Asana, Inc.",
+	"dk.ajjawi.taskcounter.mytasks": {
+		"Name": "My tasks today",
+		"Tooltip": "Tasks assigned to you due today (and overdue). Press to open My Tasks."
+	},
+	"dk.ajjawi.taskcounter.sectioncount": {
+		"Name": "Column counter",
+		"Tooltip": "Open tasks in a chosen project column (section). Press to open the project."
+	},
+	"Localization": {},
+	"dk.ajjawi.taskcounter.quickadd": {
+		"Name": "Quick add task",
+		"Tooltip": "Press, type a title, and the task is created in Asana."
+	},
+	"dk.ajjawi.taskcounter.nexttask": {
+		"Name": "Next task",
+		"Tooltip": "Shows your next task. Press to open it, hold to mark it complete."
+	}
+}

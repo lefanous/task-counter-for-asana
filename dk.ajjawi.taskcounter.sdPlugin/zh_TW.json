@@ -1,0 +1,21 @@
+{
+	"Name": "Task Counter for Asana",
+	"Description": "在 Stream Deck 上顯示 Asana：今日任務和專案欄位中的任務數。 與 Asana, Inc. 無關聯，亦未獲其認可。",
+	"dk.ajjawi.taskcounter.mytasks": {
+		"Name": "我的今日任務",
+		"Tooltip": "指派給你、今天到期（及已逾期）的任務。按下開啟「我的任務」。"
+	},
+	"dk.ajjawi.taskcounter.sectioncount": {
+		"Name": "欄位計數",
+		"Tooltip": "所選專案欄位中未完成的任務數。按下開啟專案。"
+	},
+	"Localization": {},
+	"dk.ajjawi.taskcounter.quickadd": {
+		"Name": "快速新增任務",
+		"Tooltip": "按下按鍵，輸入標題，即可在 Asana 中建立任務。"
+	},
+	"dk.ajjawi.taskcounter.nexttask": {
+		"Name": "下一項任務",
+		"Tooltip": "顯示你的下一項任務。按下開啟，長按標記為完成。"
+	}
+}

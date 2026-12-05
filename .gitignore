@@ -1,0 +1,12 @@
+node_modules/
+*.sdPlugin/bin
+*.sdPlugin/logs
+*.streamDeckPlugin
+dist/
+
+# Cloudflare / wrangler local state
+.wrangler/
+.dev.vars
+
+# OS
+.DS_Store

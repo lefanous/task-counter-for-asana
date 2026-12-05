@@ -1,0 +1,21 @@
+{
+	"Name": "Task Counter for Asana",
+	"Description": "Muestra Asana en Stream Deck: tareas de hoy y el número en una columna de proyecto. No afiliado ni respaldado por Asana, Inc.",
+	"dk.ajjawi.taskcounter.mytasks": {
+		"Name": "Mis tareas de hoy",
+		"Tooltip": "Tareas asignadas a ti que vencen hoy (y vencidas). Pulsa para abrir Mis tareas."
+	},
+	"dk.ajjawi.taskcounter.sectioncount": {
+		"Name": "Contador de columna",
+		"Tooltip": "Tareas abiertas en una columna (sección) del proyecto. Pulsa para abrir el proyecto."
+	},
+	"Localization": {},
+	"dk.ajjawi.taskcounter.quickadd": {
+		"Name": "Añadir tarea rápida",
+		"Tooltip": "Pulsa, escribe un título y la tarea se crea en Asana."
+	},
+	"dk.ajjawi.taskcounter.nexttask": {
+		"Name": "Siguiente tarea",
+		"Tooltip": "Muestra tu próxima tarea. Pulsa para abrirla, mantén pulsado para completarla."
+	}
+}

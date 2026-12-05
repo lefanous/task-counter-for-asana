@@ -1,0 +1,9 @@
+name = "taskcounter-asana-oauth"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ASANA_CLIENT_ID = "1221214138182701"
+REDIRECT_URI = "https://oauth2-redirect.elgato.com/streamdeck/plugins/message/dk.ajjawi.taskcounter"
+
+# Secret (never commit): npx wrangler secret put ASANA_CLIENT_SECRET

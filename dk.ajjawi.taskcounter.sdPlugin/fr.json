@@ -1,0 +1,21 @@
+{
+	"Name": "Task Counter for Asana",
+	"Description": "Affichez Asana sur Stream Deck : tâches du jour et nombre dans une colonne de projet. Non affilié à Asana, Inc. ni approuvé par celle-ci.",
+	"dk.ajjawi.taskcounter.mytasks": {
+		"Name": "Mes tâches du jour",
+		"Tooltip": "Tâches qui vous sont assignées pour aujourd'hui (et en retard). Appuyez pour ouvrir Mes tâches."
+	},
+	"dk.ajjawi.taskcounter.sectioncount": {
+		"Name": "Compteur de colonne",
+		"Tooltip": "Tâches ouvertes dans une colonne (section) du projet. Appuyez pour ouvrir le projet."
+	},
+	"Localization": {},
+	"dk.ajjawi.taskcounter.quickadd": {
+		"Name": "Ajout rapide de tâche",
+		"Tooltip": "Appuyez, saisissez un titre et la tâche est créée dans Asana."
+	},
+	"dk.ajjawi.taskcounter.nexttask": {
+		"Name": "Tâche suivante",
+		"Tooltip": "Affiche votre prochaine tâche. Appuyez pour l’ouvrir, maintenez pour la terminer."
+	}
+}

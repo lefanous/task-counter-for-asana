@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<script src="sdpi-components.js"></script>
+	<script src="i18n.js"></script>
+	<script src="auth.js"></script>
+</head>
+<body>
+	<sdpi-item data-i18n-label="language" label="Language">
+		<sdpi-select id="language" setting="language" global default="auto">
+			<option value="auto">Auto</option>
+			<option value="da">Dansk</option>
+			<option value="en">English</option>
+			<option value="zh">中文</option>
+			<option value="hi">हिन्दी</option>
+			<option value="es">Español</option>
+			<option value="fr">Français</option>
+		</sdpi-select>
+	</sdpi-item>
+	<sdpi-item data-i18n-label="account" label="Account">
+		<div id="auth-status" style="font-size:12px;padding:4px 0;color:#d0d0d0"></div>
+	</sdpi-item>
+	<sdpi-item>
+		<sdpi-button id="login" data-i18n-text="login">Sign in with Asana</sdpi-button>
+		<sdpi-button id="logout" data-i18n-text="logout" style="display:none">Sign out</sdpi-button>
+	</sdpi-item>
+	<details id="advanced" style="margin:4px 0 8px">
+		<summary data-i18n-text="advanced" style="font-size:12px;color:#9a9a9a;cursor:pointer;margin-left:12px">Advanced: Personal Access Token</summary>
+		<sdpi-item data-i18n-label="token" label="Asana token">
+			<sdpi-password setting="token" global></sdpi-password>
+		</sdpi-item>
+	</details>
+	<sdpi-item data-i18n-label="workspace" label="Workspace">
+		<sdpi-select setting="workspace" global datasource="getWorkspaces" hot-reload data-i18n-placeholder="workspacePh" data-i18n-loading="loading"></sdpi-select>
+	</sdpi-item>
+	<sdpi-item data-i18n-label="show">
+		<sdpi-select setting="filter" default="all">
+			<option value="all" data-i18n-text="filterAll">All my tasks</option>
+			<option value="due" data-i18n-text="filterDue">Only with due date</option>
+			<option value="today" data-i18n-text="filterToday">Overdue + today</option>
+		</sdpi-select>
+	</sdpi-item>
+	<p data-i18n-html="helpNext" style="font-size:11px;color:#9a9a9a;margin:8px 12px"></p>
+	<p data-i18n-html="help" style="font-size:11px;color:#9a9a9a;margin:8px 12px"></p>
+</body>
+</html>

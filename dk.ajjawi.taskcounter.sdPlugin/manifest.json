@@ -1,0 +1,99 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+	"Name": "Task Counter for Asana",
+	"Version": "1.0.0.0",
+	"Author": "ajjawidk",
+	"Description": "Live Asana task counts on your Stream Deck: tasks due today (with overdue warning) and the number of open tasks in any project column. Not affiliated with or endorsed by Asana, Inc.",
+	"UUID": "dk.ajjawi.taskcounter",
+	"Category": "Task Counter for Asana",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"Icon": "imgs/plugin/marketplace",
+	"CodePath": "bin/plugin.js",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "7.1"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "12"
+		},
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "24"
+	},
+	"Actions": [
+		{
+			"Name": "My tasks today",
+			"UUID": "dk.ajjawi.taskcounter.mytasks",
+			"Icon": "imgs/actions/mytasks/icon",
+			"Tooltip": "Tasks assigned to you that are due today (plus overdue). Press to open My Tasks.",
+			"PropertyInspectorPath": "ui/mytasks.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/mytasks/key",
+					"ShowTitle": false
+				}
+			],
+			"UserTitleEnabled": false
+		},
+		{
+			"Name": "Next task",
+			"UUID": "dk.ajjawi.taskcounter.nexttask",
+			"Icon": "imgs/actions/nexttask/icon",
+			"Tooltip": "Shows your next task. Press to open it, hold to mark it complete.",
+			"PropertyInspectorPath": "ui/nexttask.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/nexttask/key",
+					"ShowTitle": false
+				}
+			],
+			"UserTitleEnabled": false
+		},
+		{
+			"Name": "Column counter",
+			"UUID": "dk.ajjawi.taskcounter.sectioncount",
+			"Icon": "imgs/actions/sectioncount/icon",
+			"Tooltip": "Open tasks in a chosen project column (section). Press to open the project board.",
+			"PropertyInspectorPath": "ui/sectioncount.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/sectioncount/key",
+					"ShowTitle": false
+				}
+			],
+			"UserTitleEnabled": false
+		},
+		{
+			"Name": "Quick add task",
+			"UUID": "dk.ajjawi.taskcounter.quickadd",
+			"Icon": "imgs/actions/quickadd/icon",
+			"Tooltip": "Press, type a title, and the task is created in Asana.",
+			"PropertyInspectorPath": "ui/quickadd.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/quickadd/key",
+					"ShowTitle": false
+				}
+			],
+			"UserTitleEnabled": false
+		}
+	]
+}
