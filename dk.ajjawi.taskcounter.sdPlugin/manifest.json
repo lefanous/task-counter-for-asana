@@ -4,6 +4,7 @@
 	"Version": "1.0.0.0",
 	"Author": "ajjawidk",
 	"Description": "Live Asana task counts on your Stream Deck: tasks due today (with overdue warning) and the number of open tasks in any project column. Not affiliated with or endorsed by Asana, Inc.",
+	"URL": "https://github.com/lefanous/task-counter-for-asana",
 	"UUID": "dk.ajjawi.taskcounter",
 	"Category": "Task Counter for Asana",
 	"CategoryIcon": "imgs/plugin/category-icon",

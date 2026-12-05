@@ -14,4 +14,6 @@ When you sign in with Asana, the login confirmation is passed back to Stream Dec
 
 **Removing your data.** Click **Sign out** in the plugin settings (this also revokes access in Asana), clear the token field, or uninstall the plugin. You can also revoke access in Asana under Settings → Apps.
 
-**Contact.** Questions: contact the developer via the support link on the Elgato Marketplace listing.
+**Contact.** Questions or requests: open an issue at [https://github.com/lefanous/task-counter-for-asana/issues](https://github.com/lefanous/task-counter-for-asana/issues).
+
+The source code of the plugin and the token service is public: [https://github.com/lefanous/task-counter-for-asana](https://github.com/lefanous/task-counter-for-asana).

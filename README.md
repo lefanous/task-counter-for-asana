@@ -4,6 +4,8 @@ Live Asana task counts on your Stream Deck.
 
 > Not affiliated with, sponsored or endorsed by Asana, Inc. "Asana" is a trademark of Asana, Inc.
 
+[Privacy policy](https://lefanous.github.io/task-counter-for-asana/PRIVACY) · [Report an issue](https://github.com/lefanous/task-counter-for-asana/issues)
+
 ## Actions
 
 | Action | Shows | Press |
