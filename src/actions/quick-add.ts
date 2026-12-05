@@ -110,6 +110,7 @@ export class QuickAddAction extends SingletonAction<Settings> {
 		} catch (e) {
 			// Show why (invalid token, offline…) briefly, then restore the key.
 			await ev.action.setImage(await errorImage(e));
+			await ev.action.showAlert();
 			setTimeout(() => void restore().catch(() => {}), 4000);
 		} finally {
 			busy.delete(id);

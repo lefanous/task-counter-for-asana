@@ -108,6 +108,7 @@ export class NextTaskAction extends SingletonAction<Settings> {
 			await flash(a, "ok", () => this.refreshAll(), 900);
 		} catch (e) {
 			await a.setImage(await errorImage(e));
+			await a.showAlert();
 			setTimeout(() => void this.render(a, s).catch(() => {}), 4000);
 		}
 	}

@@ -105,7 +105,7 @@ export async function errorImage(err: unknown): Promise<string> {
 	return keyImage({ value: "!", label, alert: true });
 }
 
-/** Full-key on-brand feedback: teal check (ok) or red cross (fail). Replaces Stream Deck's showOk/showAlert. */
+/** Full-key on-brand feedback: teal check (ok) or red cross (fail). Failures also get Stream Deck's showAlert. */
 export function feedbackImage(kind: "ok" | "fail"): string {
 	const ok = kind === "ok";
 	const color = ok ? ACCENT : ALERT;
@@ -124,6 +124,7 @@ ${mark}
 /** Show feedback on a key for a moment, then let `restore` redraw it. */
 export async function flash<S extends JsonObject>(a: KeyAction<S>, kind: "ok" | "fail", restore: () => Promise<void>, ms = 1200): Promise<void> {
 	await a.setImage(feedbackImage(kind));
+	if (kind === "fail") await a.showAlert();
 	setTimeout(() => void restore().catch(() => {}), ms);
 }
 
