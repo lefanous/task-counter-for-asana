@@ -2,7 +2,7 @@
 
 ## 1.0.0 — unreleased
 
-Free and open source (MIT).
+Free and open source (MIT). Tested on macOS; Windows support is experimental.
 
 - **My tasks today**: count of tasks due today (+ overdue), red overdue state, press opens My Tasks (falls back to Asana home).
 - **Column counter**: open tasks in a chosen project section, press opens the board.

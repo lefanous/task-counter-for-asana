@@ -15,6 +15,8 @@ Live Asana task counts on your Stream Deck.
 | **Column counter** | Open tasks in a chosen project column (section), e.g. a leads pipeline. Optional: turns red at a threshold, shows "+N new" for tasks that arrived since your last press (optionally blinking). | Resets "new" (opens board if nothing new). Hold to open board. Configurable. |
 | **Quick add task** | A "+" key. | Opens a small dialog: type a title, press Enter, and the task is created (in My Tasks or a chosen project/column). Smart titles: "Call Peter tomorrow @mads" sets due date and assignee (today/tomorrow/weekdays/next week/dates, in all 6 languages). |
 
+**Platforms:** macOS (tested). Windows support is **experimental**: it should work, but has not been tested yet. Please [open an issue](https://github.com/lefanous/task-counter-for-asana/issues) if something doesn't.
+
 Keys refresh every 60 s. Languages: English, Dansk, 中文, हिन्दी, Español, Français (or Auto = Stream Deck language).
 
 ## Setup

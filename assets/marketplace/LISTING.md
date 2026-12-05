@@ -26,6 +26,7 @@ See what needs doing without opening Asana. Task Counter for Asana puts live tas
 - Sign in with Asana in one click. No tokens to copy, and sign-in renews automatically.
 - Available in English, Dansk, Español, Français, 中文 and हिन्दी.
 - Free and open source (MIT). No tracking.
+- Built and tested on macOS. **Windows support is experimental**, so please report anything that doesn't work: https://github.com/lefanous/task-counter-for-asana/issues
 
 Not affiliated with, sponsored or endorsed by Asana, Inc. "Asana" is a trademark of Asana, Inc.
 
